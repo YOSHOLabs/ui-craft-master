@@ -1,10 +1,10 @@
 # Icons, CTA Patterns & UX Microcopy Reference
 
-Synthesizes `neaticons.com` icon specifications, `cta.gallery` conversion patterns, `frontend-design` writing craft, `impeccable/reference/clarify.md`, and `web-design-guidelines`.
+Guidance for consistent `24px` SVG icon systems, high-clarity CTA sections, action-oriented interface copy, and localization polish.
 
 ## 1. Iconography System
 
-Grounded in clean `24px` vector architecture (`neaticons.com`):
+Standards for clean, scalable `24px` vector icon systems:
 
 ### Grid & Stroke Standards
 - **Base grid:** Author and align icons strictly on a **`24 × 24 px`** canvas (`viewBox="0 0 24 24"`).
@@ -29,7 +29,7 @@ Pick **one** family as the project standard and stay consistent across the entir
 
 ## 2. CTA Section Patterns
 
-Adapted from `cta.gallery`:
+Functional call-to-action archetypes and high-contrast closing layouts:
 
 ### 5 Functional CTA Types
 1. **Inline Action Button** — Immediate task or route navigation (`"Start Free Trial"`, `"Open Studio"`).

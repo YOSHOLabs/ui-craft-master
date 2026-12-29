@@ -1,32 +1,35 @@
 # ui-craft-master
 
-A unified, Progressive Disclosure UI/UX design, motion, iconography, CTA copywriting, and accessibility audit skill for Antigravity and AI coding agents—combining proven web patterns from 11 curated design references with strict anti-cliché craft rules and Web Interface Guidelines.
+An independent, original Progressive Disclosure UI/UX design, motion, iconography, CTA copywriting, frontend security, and accessibility audit skill for Antigravity and AI coding agents.
 
-Antigravity および AI コーディングエージェント向けの統合 UI/UX 設計・実装・監査スキルです。
-既存 3 スキルの設計規律・品質基準と、11 の Web デザイン参考サイトから抽出した実践知見を、段階的開示（Progressive Disclosure）構成にまとめています。
+Antigravity および AI コーディングエージェント向けの、独立作成した UI/UX 設計・演出・コピー・セキュリティ・アクセシビリティ監査スキルです。段階的開示（Progressive Disclosure）構成により、必要なリファレンスだけを読み込んでコンテキスト消費を抑えます。
 
-## 統合元リソース
+## Inspired by (Open-Source Guidelines)
 
-### 既存スキル（設計規律・品質基準）
-- `frontend-design` — 2 パス設計、独自性のある視覚設計、タイポグラフィ、UI ライティング
-- `impeccable` — 4 つの Surface Mode（`Persuade` / `Operate` / `Read` / `Experience`）、Craft Floor、レイアウト・コピー改善
-- `web-design-guidelines` — アクセシビリティ、フォーム、モーション、パフォーマンス、i18n、`file:line` 監査フォーマット
+設計ワークフロー・監査基準の考え方については、以下のオープンソースプロジェクトから着想を得ています（詳細は [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) を参照）。
 
-### 参考 Web サイト（11 サイト）
+- `frontend-design` (Apache-2.0) — 2 パス設計、独自性のある視覚設計、タイポグラフィ、UI ライティング
+- `impeccable` (Apache-2.0) — 4 つの Surface Mode（`Persuade` / `Operate` / `Read` / `Experience`）、Craft Floor、レイアウト・コピー改善
+- `web-design-guidelines` (`vercel-labs/web-interface-guidelines`) — アクセシビリティ、フォーム、モーション、パフォーマンス、i18n、`file:line` 監査フォーマット
 
-| # | サイト | 統合した知見 |
+## Recommended Design Resources (参考デザインサイト)
+
+UI/UX の実例やアセットを探す際の外部参考サイト一覧です。  
+*(※ 本リポジトリにはこれらのサイトの画像・アイコン・テンプレート・本文・プロンプト等の素材やデータは一切含まれておらず、各サイトとの提携・推奨関係もありません。)*
+
+| # | サイト | 特徴・カテゴリ |
 |---|---|---|
-| 1 | `godly.website` | 世界観類型、タイポグラフィ主導の構成、シネマティック／スクロール連動演出 |
-| 2 | `neaticons.com` | 24×24px グリッド、1.5px 基準ストローク、7 スタイル体系から 1 系統統一 |
-| 3 | `shotreel.app` | スクショ・UI モックアップの 11 種フレーミング類型とアスペクト比選定 |
-| 4 | `motionin.design` | 物理ベース／カーソル連動インタラクションと省エネ・アクセシビリティ実装基準 |
-| 5 | `modulify.ai` | モジュラーなセクション設計思想 |
-| 6 | `wedoflow.com` | コンバージョン重視のテンプレート構造 |
-| 7 | `landdding.com` | LP の 11 モジュール心理導線フロー |
-| 8 | `wonderlist.design` | マルチページ／フルサイトの設計ブループリント一貫性 |
-| 9 | `theinternetdesigns.com` | 現代的なレイアウト・視覚階層トレンド |
-| 10 | `cta.gallery` | CTA の 5 分類×4 レイアウトと行動喚起動詞・摩擦低減マイクロコピー |
-| 11 | `modulify.ai/templates` | 業種別のセクション組替パターン（SaaS / Agency / Portfolio / E-Commerce / App / Docs） |
+| 1 | `godly.website` | モダン Web デザイン・タイポグラフィ・演出ギャラリー |
+| 2 | `neaticons.com` | 24×24px グリッドのベクターアイコン素材 |
+| 3 | `shotreel.app` | スクリーンショット・UI モックアップの見せ方・動画化ツール |
+| 4 | `motionin.design` | 物理ベース・カーソル連動モーションの参考集 |
+| 5 | `modulify.ai` | モジュラー構成の Web サイト構築・テンプレート生成 |
+| 6 | `wedoflow.com` | コンバージョンを意識したテンプレート・フロー参考 |
+| 7 | `landdding.com` | ランディングページ（LP）構成ギャラリー |
+| 8 | `wonderlist.design` | マルチページ／フルサイトの設計リソース |
+| 9 | `theinternetdesigns.com` | 現代的な Web レイアウト・UI インスピレーション集 |
+| 10 | `cta.gallery` | CTA セクション・ボタン文言のギャラリー |
+| 11 | `modulify.ai/templates` | 業種別のレイアウト・テンプレート集 |
 
 ## ディレクトリ構成
 

@@ -1,6 +1,6 @@
 # Visual World & Layout Reference
 
-Synthesizes inspiration and structural blueprints from `godly.website`, `theinternetdesigns.com`, `wonderlist.design`, `landdding.com`, `wedoflow.com`, `modulify.ai`, and `modulify.ai/templates`, filtered through the anti-cliché discipline of `frontend-design` and `impeccable`.
+Guidance for visual art direction, typographic hierarchy, modular landing page & multi-page layouts, and anti-cliché CSS craft.
 
 ## 1. Visual World Archetypes
 
@@ -35,7 +35,7 @@ Select an art direction derived from the subject and visitor mode—never by ran
 
 ## 3. Modular Landing Page Blueprint (11-Module Flow)
 
-Distilled from conversion-focused templates (`landdding.com`, `wedoflow.com`, `modulify.ai`, `wonderlist.design`). Select and reorder only the modules that earn their place for the specific product:
+A proven conversion-oriented flow for marketing surfaces. Select and reorder only the modules that earn their place for the specific product:
 
 | # | Module | Structural Pattern | Anti-Slop Filter |
 |---|---|---|---|
@@ -53,7 +53,7 @@ Distilled from conversion-focused templates (`landdding.com`, `wedoflow.com`, `m
 
 ## 4. Industry & Multi-Page Adaptation
 
-Drawing from modular multi-page systems (`modulify.ai/templates`, `wonderlist.design`), adapt module selection rather than shipping one universal SaaS skeleton:
+Adapt module selection to the product category and visitor mode rather than shipping one universal SaaS skeleton:
 
 - **SaaS / AI Tool (`Persuade`):** Header → Artifact/Demo Hero → Logo Proof → Asymmetric Feature Bento → Interactive Deep-Dive → Pricing → FAQ → Final CTA → Footer.
 - **Agency / Creative Studio (`Persuade` + `Experience`):** Minimal Header → Editorial/Motion Hero → Selected Work Showcase (large imagery) → Capabilities List (proximity & rules, not card boxes) → Testimonials → Inquiry CTA → Footer.

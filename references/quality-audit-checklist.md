@@ -1,6 +1,6 @@
 # Quality Audit & Craft Floor Checklist
 
-Synthesizes `impeccable/reference/craft-floor.md` and Vercel `web-design-guidelines`. Use as a pre-ship gate when building UI and as a structured checklist when auditing existing files.
+Pre-ship Craft Floor, accessibility, performance, and frontend security audit checklist. Use as a gate when building UI and as a structured rubric when reviewing existing files.
 
 ## 1. Craft Floor & Visual Restraint
 

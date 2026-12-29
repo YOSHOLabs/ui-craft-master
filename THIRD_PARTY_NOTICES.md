@@ -6,8 +6,8 @@
 
 Design methodology, surface mode concepts, and engineering review checklists in this skill were informed by the following open-source projects:
 
-- **`frontend-design`** — Licensed under the Apache License, Version 2.0.
-- **`impeccable`** (Copyright 2025 Paul Bakaus) — Licensed under the Apache License, Version 2.0.
+- **`frontend-design`** — Licensed under the [Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0).
+- **`impeccable`** (Copyright 2025 Paul Bakaus) — Licensed under the [Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0).
 - **`web-design-guidelines`** (`vercel-labs/web-interface-guidelines`) — Open-source Web Interface Guidelines published by Vercel.
 
 ## Trademarks & Non-Affiliation

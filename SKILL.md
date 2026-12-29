@@ -10,7 +10,7 @@ description: >-
 
 # UI Craft Master
 
-Integrates conversion-tested web design patterns (drawn from 11 curated design references) with anti-cliché visual craft (`frontend-design`, `impeccable`) and strict engineering/accessibility verification (`web-design-guidelines`).
+A standalone, Progressive Disclosure UI/UX design, motion, iconography, CTA copywriting, frontend security, and accessibility audit skill for AI coding agents.
 
 ## Core Philosophy
 
@@ -61,13 +61,9 @@ Audit Pass 1 against the 5 most common AI-generated design defaults. If any free
 Load only the reference file(s) needed for the current task:
 
 - **Visual world, typography, LP & multi-page section flows, modular templates, CSS discipline** → [references/visual-world-and-layout.md](references/visual-world-and-layout.md)
-  *(synthesizes `godly.website`, `theinternetdesigns.com`, `wonderlist.design`, `landdding.com`, `wedoflow.com`, `modulify.ai`, `modulify.ai/templates`, `frontend-design`, `impeccable`)*
 - **Physics & cursor-responsive motion, scrollytelling, screenshot & UI mockup showcase framing** → [references/motion-and-showcase.md](references/motion-and-showcase.md)
-  *(synthesizes `motionin.design`, `shotreel.app`, `godly.website`, `impeccable`, `web-design-guidelines`)*
 - **24px SVG icon systems, CTA layouts, action-oriented & UX microcopy** → [references/icons-and-cta-copy.md](references/icons-and-cta-copy.md)
-  *(synthesizes `neaticons.com`, `cta.gallery`, `frontend-design`, `impeccable`, `web-design-guidelines`)*
-- **Pre-ship Craft Floor & Web Interface Guidelines audit (`file:line` format)** → [references/quality-audit-checklist.md](references/quality-audit-checklist.md)
-  *(synthesizes `web-design-guidelines`, `impeccable/reference/craft-floor.md`)*
+- **Pre-ship Craft Floor, accessibility, performance & frontend security audit (`file:line` format)** → [references/quality-audit-checklist.md](references/quality-audit-checklist.md)
 
 ## Step 4 — Execution Discipline & Pre-Ship Gate
 

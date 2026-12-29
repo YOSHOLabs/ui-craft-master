@@ -1,6 +1,6 @@
 # Motion & Product Showcase Reference
 
-Synthesizes physics/cursor-driven motion (`motionin.design`, `godly.website`), screenshot/UI mockup showcase framing (`shotreel.app`), and performance/accessibility rules (`impeccable`, `web-design-guidelines`).
+Guidance for physics- and cursor-driven motion, scrollytelling performance, accessibility guardrails, and product screenshot / UI mockup framing.
 
 ## 1. Motion Budget & Principles
 
@@ -12,7 +12,7 @@ Synthesizes physics/cursor-driven motion (`motionin.design`, `godly.website`), s
 
 ## 2. Physics & Cursor-Responsive Patterns
 
-Adapted from `motionin.design` and `godly.website` interaction patterns:
+Common interaction archetypes with practical accessibility and performance guardrails:
 
 | Pattern | Mechanism | Best Use | Guardrail |
 |---|---|---|---|
@@ -34,7 +34,7 @@ Adapted from `motionin.design` and `godly.website` interaction patterns:
 
 ## 3. Product Screenshot & UI Mockup Showcase
 
-Adapted from `shotreel.app`'s showcase framing families for presenting static screenshots, live DOM mockups, or short demo clips with studio polish:
+11 framing families for presenting static screenshots, live DOM mockups, or short demo clips with studio polish:
 
 ### 11 Framing Families
 
