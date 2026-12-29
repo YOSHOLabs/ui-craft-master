@@ -60,7 +60,7 @@ Synthesizes `impeccable/reference/craft-floor.md` and Vercel `web-design-guideli
 
 ## 6. Navigation, State, i18n & Hydration
 
-- [ ] Filters, tabs, pagination, and expanded panels reflect in URL query params where deep-linking matters.
+- [ ] Filters, tabs, pagination, and expanded panels reflect in URL query params where deep-linking matters (**never** store tokens, secrets, emails, or PII in URL query params).
 - [ ] Links use real `<a>`/`<Link>` so middle-click and Cmd/Ctrl+click work.
 - [ ] Destructive actions provide confirmation or Undo window—never fire irreversibly on a single accidental click.
 - [ ] Dates, times, and numbers use `Intl.DateTimeFormat` / `Intl.NumberFormat` (no hardcoded formats); guard client/server hydration mismatches.
@@ -68,7 +68,18 @@ Synthesizes `impeccable/reference/craft-floor.md` and Vercel `web-design-guideli
 - [ ] Brand names, code tokens, and identifiers wrapped with `translate="no"`.
 - [ ] All interactive elements display clear `hover:`, `active:`, and `focus-visible:` contrast increases.
 
-## 7. Hard Anti-Patterns (Flag Immediately)
+## 7. Frontend Security & Secret Hygiene
+
+- [ ] **XSS & HTML injection:** Avoid `dangerouslySetInnerHTML`, `innerHTML`, `outerHTML`, and `document.write`; if rich HTML is unavoidable, sanitize strictly with an allowlist sanitizer (e.g., DOMPurify) before rendering.
+- [ ] **Untrusted SVG safety:** Never render unsanitized user-supplied inline SVG (strip `<script>`, `on*` event handlers, `<foreignObject>`, and external `href` references, or render via `<img src>` with safe headers).
+- [ ] **URL scheme validation:** Validate dynamic `href`/`src` URLs against an explicit protocol allowlist (`https:`, `http:`, `mailto:`, relative paths); reject `javascript:`, `vbscript:`, and `data:text/html`.
+- [ ] **External links:** Every `target="_blank"` link includes `rel="noopener noreferrer"`.
+- [ ] **Client-side secret hygiene:** Never hardcode API keys, private tokens, or credentials in frontend bundles, `NEXT_PUBLIC_*`/`VITE_*` public env vars, DOM attributes, or logs. Keep auth tokens in `HttpOnly; Secure; SameSite` cookies rather than `localStorage` where applicable.
+- [ ] **No PII or secrets in URLs:** Never pass auth tokens, session IDs, passwords, or sensitive PII in URL query parameters or hash fragments (they leak via browser history, server logs, and `Referer` headers).
+- [ ] **Auth form integrity:** Keep `type="password"` and proper `autocomplete` (`username`, `current-password`, `new-password`) on real authentication forms; use `autocomplete="off"` only on non-auth fields.
+- [ ] **Third-party assets:** Self-host critical fonts/assets when possible; when loading third-party scripts/styles from CDNs, pin versions and use Subresource Integrity (`integrity` + `crossorigin`) and CSP-compatible patterns (avoid inline event handlers like `onclick="..."`).
+
+## 8. Hard Anti-Patterns (Flag Immediately)
 
 | Anti-Pattern | Fix |
 |---|---|
@@ -85,8 +96,13 @@ Synthesizes `impeccable/reference/craft-floor.md` and Vercel `web-design-guideli
 | Animated GIF for UI loop | Replace with compressed MP4/WebM + poster |
 | Hardcoded date/number format | Use `Intl.DateTimeFormat` / `Intl.NumberFormat` |
 | Gesture-only control | Add click/tap and keyboard alternative |
+| `dangerouslySetInnerHTML` / `innerHTML` with untrusted data | Render as text or sanitize strictly with allowlist |
+| Unvalidated dynamic `href`/`src` (`javascript:` URI) | Allowlist `https:`, `http:`, `mailto:`, or relative paths |
+| `target="_blank"` missing `rel="noopener noreferrer"` | Add `rel="noopener noreferrer"` |
+| Unsanitized user-supplied inline `<svg>` | Sanitize SVG or render safely as image asset |
+| Secrets, API keys, or PII in client code or URL query params | Move secrets server-side; omit sensitive data from URLs |
 
-## 8. Audit Output Format (Code Reviews)
+## 9. Audit Output Format (Code Reviews)
 
 When reviewing existing files, group by file using clickable `file:line` references. Terse, high signal-to-noise, no preamble:
 

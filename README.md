@@ -32,14 +32,17 @@ Antigravity および AI コーディングエージェント向けの統合 UI/
 
 ```text
 ui-craft-master/
-├── SKILL.md                              # スキル本体（発動条件・Surface Mode・2パス設計・参照ルーター）
+├── SKILL.md                              # スキル本体（発動条件・Surface Mode・2パス設計・信頼境界・参照ルーター）
 ├── README.md                             # 本ドキュメント
+├── LICENSE                               # MIT License
+├── SECURITY.md                           # セキュリティポリシー・脆弱性報告窓口
+├── THIRD_PARTY_NOTICES.md                # 帰属表記・商標に関する非提携通知
 ├── .gitignore
 └── references/
     ├── visual-world-and-layout.md        # 世界観・タイポ・LP 11モジュール構成・CSS規律
     ├── motion-and-showcase.md            # 物理/カーソルモーション・スクショ演出11類型
     ├── icons-and-cta-copy.md             # 24pxアイコン設計・CTA構成・UXマイクロコピー
-    └── quality-audit-checklist.md        # Craft Floor & Web Interface Guidelines 監査表
+    └── quality-audit-checklist.md        # Craft Floor / a11y / フロントエンドセキュリティ監査表
 ```
 
 ## インストール方法 / Installation
@@ -73,6 +76,14 @@ git clone https://github.com/YOSHOLabs/ui-craft-master.git ".agents/skills/ui-cr
 ```
 
 配置後、Antigravity は `SKILL.md` の YAML フロントマター（`name` / `description`）を自動検出し、UI 設計・実装・アニメーション・コピー改善・監査タスクで必要なリファレンスのみを読み込んで発動します。
+
+## Security
+
+This repository contains static Markdown instructions only (no executable code, telemetry, or runtime network fetches). For safe-usage rules and private vulnerability reporting, see [SECURITY.md](SECURITY.md).
+
+## Attribution & Trademarks
+
+For open-source inspirations and trademark non-affiliation notices regarding referenced design websites, see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ## License
 
